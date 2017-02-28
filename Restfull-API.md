@@ -1,9 +1,9 @@
 API Preview
 See one of:
 
-* [All apps](#all-apps) - all apps
-* [All versions of the specific app](#all-versions-of-the-specific-app) - all versions of
-* [Detail of the specific version of one app](#detail-of-the-specific-version-of-one-app) - detail
+* [All apps](#all-apps) 
+* [All versions of the specific app](#all-versions-of-the-specific-app) 
+* [Detail of the specific version of one app](#detail-of-the-specific-version-of-one-app) 
 
 ## All apps
 
