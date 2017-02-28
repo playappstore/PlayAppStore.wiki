@@ -5,7 +5,7 @@ See one of:
 * [All versions of the specific app](#all-versions) - all versions
 * [Detail of the specific version of one app](#detail) - detail
 
-### [All apps](all-apps)
+## [All apps](all-apps)
 
 path:
 ```
@@ -53,7 +53,7 @@ response:
 ```
 
 
-### [All versions of the specific app](all-versions)
+## [All versions of the specific app](all-versions)
 
 path:
 ```
