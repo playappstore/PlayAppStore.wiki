@@ -53,7 +53,7 @@ response:
 ```
 
 
-## [All versions of the specific app](all-versions)
+## [All versions](all-versions)
 
 path:
 ```
