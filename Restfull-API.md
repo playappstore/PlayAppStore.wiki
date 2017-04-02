@@ -3,9 +3,9 @@ See one of:
 
 * [All records](#all-records) 
 * [All versions of the specific record](#all-versions-of-the-specific-record) 
-* [Detail of the specific version of one app](#detail-of-the-specific-version-of-one-record) 
+* [Detail of the specific version](#detail-of-the-specific-version) 
 
-## All apps
+## All reocrds
 
 path:
 ```
@@ -113,7 +113,7 @@ response:
 ```
 
 
-## Detail of the specific version of one app
+## Detail of the specific version
 
 path:
 ```
