@@ -1,3 +1,4 @@
+Config file example:
 ``` 
 {
     "host": "store.playappstore.store",
@@ -7,3 +8,6 @@
     "masterKey": "playappstore"
 }
 ```
+
+
+
